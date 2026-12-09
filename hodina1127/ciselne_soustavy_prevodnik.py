@@ -48,4 +48,7 @@ while aktualni <= konec_intervalu:
     bin = preved_soustavu(aktualni, 2)
     oct = preved_soustavu(aktualni, 8)
     hex = preved_soustavu(aktualni, 16)
-    
+
+    print(f"{dec}\t{bin}\t{oct}\t{hex}")
+
+    aktualni += 1
